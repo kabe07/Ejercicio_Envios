@@ -28,13 +28,69 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.btalta = new System.Windows.Forms.Button();
+            this.button2 = new System.Windows.Forms.Button();
+            this.lb = new System.Windows.Forms.ListBox();
+            this.btlistar = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // btalta
+            // 
+            this.btalta.Location = new System.Drawing.Point(315, 12);
+            this.btalta.Name = "btalta";
+            this.btalta.Size = new System.Drawing.Size(75, 33);
+            this.btalta.TabIndex = 0;
+            this.btalta.Text = "Alta Envio";
+            this.btalta.UseVisualStyleBackColor = true;
+            this.btalta.Click += new System.EventHandler(this.btalta_Click);
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(-90, -25);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(75, 23);
+            this.button2.TabIndex = 1;
+            this.button2.Text = "button2";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
+            // lb
+            // 
+            this.lb.FormattingEnabled = true;
+            this.lb.Location = new System.Drawing.Point(12, 12);
+            this.lb.Name = "lb";
+            this.lb.Size = new System.Drawing.Size(297, 134);
+            this.lb.TabIndex = 2;
+            // 
+            // btlistar
+            // 
+            this.btlistar.Location = new System.Drawing.Point(315, 72);
+            this.btlistar.Name = "btlistar";
+            this.btlistar.Size = new System.Drawing.Size(75, 36);
+            this.btlistar.TabIndex = 3;
+            this.btlistar.Text = "Listar Envios";
+            this.btlistar.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(403, 164);
+            this.Controls.Add(this.btlistar);
+            this.Controls.Add(this.lb);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.btalta);
+            this.Name = "Form1";
             this.Text = "Form1";
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Button btalta;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.ListBox lb;
+        private System.Windows.Forms.Button btlistar;
     }
 }
 

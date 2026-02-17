@@ -16,5 +16,22 @@ namespace Ejercicio_Envio
         {
             InitializeComponent();
         }
+        Envio envio1;
+        Envio envio2;
+        private void btalta_Click(object sender, EventArgs e)
+        {
+            envio1 = new Envio();
+            Costo fijo = new Fijo("Peaje puente zarate", 300);
+            Costo variable = new Variable("Combustible-Litros", 1500.50, 500);
+            envio1.AgregarCosto(fijo);
+            envio1.AgregarCosto(variable);
+            envio2 = new Envio();
+            Costo fijo2 = new Fijo("Peaje Tunel", 300);
+            Costo variable2 = new Variable("Horas conduccion", 500, 10);
+            envio2.AgregarCosto(fijo2);
+            envio2.AgregarCosto(variable2);
+
+
+        }
     }
 }
