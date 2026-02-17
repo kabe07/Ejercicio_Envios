@@ -9,7 +9,7 @@ namespace Ejercicio_Envio
     public abstract class Costo
     {
         public string Concepto { get; }
-        public virtual double ValorFinal { get; }
+        public virtual double ValorFinal { get; protected set; }
         public Costo(string concepto)
         {
             Concepto = concepto;
