@@ -24,7 +24,7 @@ namespace Ejercicio_Envio
         }
         public override string VerDetalle()
         {
-            return $"Concepto:{Concepto}-Precio por unidad:{PrecioPorUnidad}-Unidades:{Unidades}";
+            return $"Concepto:{Concepto}-Precio por unidad:{PrecioPorUnidad}-Unidades:{Unidades}-Valor Final{ValorFinal}";
         }
     }
 }
