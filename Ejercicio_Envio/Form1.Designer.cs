@@ -30,8 +30,8 @@
         {
             this.btalta = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
-            this.lb = new System.Windows.Forms.ListBox();
             this.btlistar = new System.Windows.Forms.Button();
+            this.tb = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // btalta
@@ -53,14 +53,6 @@
             this.button2.Text = "button2";
             this.button2.UseVisualStyleBackColor = true;
             // 
-            // lb
-            // 
-            this.lb.FormattingEnabled = true;
-            this.lb.Location = new System.Drawing.Point(12, 12);
-            this.lb.Name = "lb";
-            this.lb.Size = new System.Drawing.Size(297, 134);
-            this.lb.TabIndex = 2;
-            // 
             // btlistar
             // 
             this.btlistar.Location = new System.Drawing.Point(315, 72);
@@ -69,19 +61,29 @@
             this.btlistar.TabIndex = 3;
             this.btlistar.Text = "Listar Envios";
             this.btlistar.UseVisualStyleBackColor = true;
+            this.btlistar.Click += new System.EventHandler(this.btlistar_Click);
+            // 
+            // tb
+            // 
+            this.tb.Location = new System.Drawing.Point(12, 12);
+            this.tb.Multiline = true;
+            this.tb.Name = "tb";
+            this.tb.Size = new System.Drawing.Size(297, 140);
+            this.tb.TabIndex = 4;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(403, 164);
+            this.Controls.Add(this.tb);
             this.Controls.Add(this.btlistar);
-            this.Controls.Add(this.lb);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.btalta);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -89,8 +91,8 @@
 
         private System.Windows.Forms.Button btalta;
         private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.ListBox lb;
         private System.Windows.Forms.Button btlistar;
+        private System.Windows.Forms.TextBox tb;
     }
 }
 

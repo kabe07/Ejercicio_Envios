@@ -33,5 +33,11 @@ namespace Ejercicio_Envio
 
 
         }
+
+        private void btlistar_Click(object sender, EventArgs e)
+        {
+            tb.Text=envio1.VerDetalle();
+            tb.Text=envio2.VerDetalle();
+        }
     }
 }
